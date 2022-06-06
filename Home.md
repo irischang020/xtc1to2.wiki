@@ -7,7 +7,7 @@ Welcome to the xtc1to2 wiki!
 `source /cds/sw/ds/ana/conda2/manage/bin/psconda.sh`  
 `conda deactivate`  
 `conda activate ps-4.5.10`  
-`RELDIR=/cds/home/m/monarin/lcls2`    # Please use Mona's psana2 env
+`RELDIR=/cds/home/m/monarin/lcls2`    # Please use Mona's psana2 env  
 `export PATH=$RELDIR/install/bin:${PATH}`  
 `pyver=$(python -c "import sys; print(str(sys.version_info.major)+'.'+str(sys.version_info.minor))")`  
 `export PYTHONPATH=$RELDIR/install/lib/python$pyver/site-packages`  
