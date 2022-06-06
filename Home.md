@@ -1,10 +1,10 @@
 Welcome to the xtc1to2 wiki!
 
-**xtc1 to xtc2 conversion | Set up environment**
-•Source psana2 environment.
-`unset LD_LIBRARY_PATH`
-`unset PYTHONPATH`
-`source /cds/sw/ds/ana/conda2/manage/bin/psconda.sh`
+**Set up environment**
+* Source psana2 environment
+`unset LD_LIBRARY_PATH`  
+`unset PYTHONPATH`  
+`source /cds/sw/ds/ana/conda2/manage/bin/psconda.sh`  
 `conda deactivate`
 `conda activate ps-4.5.10`
 `RELDIR=/cds/home/m/monarin/lcls2    # Please use Mona's psana2 env`
