@@ -11,7 +11,7 @@ Welcome to the xtc1to2 wiki!
 `export PATH=$RELDIR/install/bin:${PATH}`  
 `pyver=$(python -c "import sys; print(str(sys.version_info.major)+'.'+str(sys.version_info.minor))")`  
 `export PYTHONPATH=$RELDIR/install/lib/python$pyver/site-packages`  
-`export TESTRELDIR=$RELDIR/install` # for procmgr 
+`export TESTRELDIR=$RELDIR/install` # for procmgr  
 `export MANPATH=$CONDA_PREFIX/share/man${MANPATH:+:${MANPATH}} ` # needed by Ric to get correct libfabric man pages  
 
 * Set up Python path to use Mona’s xtc1to2 package.  
