@@ -1,6 +1,6 @@
 Welcome to the xtc1to2 wiki!
 
-**Set up environment**
+**Set Up Environment**
 * Source psana2 environment  
 `unset LD_LIBRARY_PATH`  
 `unset PYTHONPATH`  
@@ -18,6 +18,7 @@ Welcome to the xtc1to2 wiki!
 `git clone git@github.com:monarin/xtc1to2.git`  
 `export PYTHONPATH=$<PATH_TO_xtc1to2>:$PYTHONPATH `
 
+**Launch**
 As of now, please launch the following two programs in the same node:
 * Open a terminal and launch service  
        `python zmq_pull.py`
