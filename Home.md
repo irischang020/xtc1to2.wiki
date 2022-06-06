@@ -18,7 +18,7 @@ Welcome to the xtc1to2 wiki!
 `git clone git@github.com:monarin/xtc1to2.git`  
 `export PYTHONPATH=$<PATH_TO_xtc1to2>:$PYTHONPATH `
 
-**Launch**
+**Launch**  
 As of now, please launch the following two programs in the same node:
 * Open a terminal and launch service  
        `python zmq_pull.py`
@@ -28,3 +28,6 @@ As of now, please launch the following two programs in the same node:
 `export PYTHONPATH=$<PATH_TO_xtc1to2>:$PYTHONPATH`  
 * Launch conversion in the second terminal  
        `python zmq_push.py`
+
+
+Note that the two terminals must be on the same psanagpu node so for push and pull to work.
