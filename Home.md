@@ -7,20 +7,18 @@ Welcome to the xtc1to2 wiki!
 `source /cds/sw/ds/ana/conda2/manage/bin/psconda.sh`  
 `conda deactivate`  
 `conda activate ps-4.5.10`  
-`RELDIR=/cds/home/m/monarin/lcls2`    # Please use Mona's psana2 env  
+`RELDIR=/cds/home/m/monarin/lcls2` # Please use Mona's psana2 env  
 `export PATH=$RELDIR/install/bin:${PATH}`  
 `pyver=$(python -c "import sys; print(str(sys.version_info.major)+'.'+str(sys.version_info.minor))")`  
 `export PYTHONPATH=$RELDIR/install/lib/python$pyver/site-packages`  
-# for procmgr 
-`export TESTRELDIR=$RELDIR/install`  
-# needed by Ric to get correct libfabric man pages
-`export MANPATH=$CONDA_PREFIX/share/man${MANPATH:+:${MANPATH}} `  
+`export TESTRELDIR=$RELDIR/install` # for procmgr 
+`export MANPATH=$CONDA_PREFIX/share/man${MANPATH:+:${MANPATH}} ` # needed by Ric to get correct libfabric man pages  
 
 * Set up Python path to use Mona’s xtc1to2 package.
 `git clone git@github.com:monarin/xtc1to2.git`
 `export PYTHONPATH=$<PATH_TO_xtc1to2>:$PYTHONPATH `
 
-As of now, please launch the following two programs in the same node.
+As of now, please launch the following two programs in the same node:
 * Open a terminal and launch service  
        `python zmq_pull.py`
 * Open another terminal and set up environment  
