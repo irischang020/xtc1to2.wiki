@@ -15,7 +15,7 @@ Welcome to the xtc1to2 wiki!
 `export MANPATH=$CONDA_PREFIX/share/man${MANPATH:+:${MANPATH}} ` # needed by Ric to get correct libfabric man pages  
 
 * Set up Python path to use Mona’s xtc1to2 package.  
-`git clone git@github.com:monarin/xtc1to2.git`
+`git clone git@github.com:monarin/xtc1to2.git`  
 `export PYTHONPATH=$<PATH_TO_xtc1to2>:$PYTHONPATH `
 
 As of now, please launch the following two programs in the same node:
